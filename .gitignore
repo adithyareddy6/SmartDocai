@@ -2,8 +2,16 @@ venv/
 __pycache__/
 *.pyc
 .env
+
+# ML / AI files
 *.pt
 *.pth
 *.h5
+*.ckpt
+
+# datasets
+data/
+datasets/
+*.csv
 *.wav
 *.mp3
